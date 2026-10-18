@@ -240,59 +240,68 @@ WEEKS: list[dict] = [
     },
 ]
 
-# Week 2 — Reset (Mon 28 Sep – Sun 4 Oct) · target 17–19 km, 2× legs, 1× yoga
+# Week 5 — Aerobic base (Mon 19 Oct – Sun 25 Oct) · plan says 21–23 km, we run
+# ~17 km. Garmin says the last 4 weeks held 5 runs / 27.4 km total and exactly
+# one run since 23 Sep (4.02 km on 12 Oct @ 6:00/km, HR 164), with no strength
+# session in 20 days and no readiness/HRV/sleep data recorded at all. Jumping
+# 4 km → 21 km would break the 10%/week spirit badly, so week 5 is re-entry:
+# 3 runs (5 + 5 + 7 km), 2 legs days, 1 mobility, strides as the only intensity.
+# No quality session — there is no readiness data to justify one.
 #
 # Calendar constraints read from iCloud for this week:
-#   Mon 28  ML møte 08–14 · Kimmo 14–15:15 · WAI styremøte 16–18 · WAI møte 18–20
-#           → fully booked 08:00–20:00, AND it is the morning after "Cava Bdag"
-#             (all-day Sun 27) → rest day, no session placed.
-#   Tue 29  Lesing 08–12 · TTT09 12:15–14 · tennis/golf 13–16 → strength at 17:00.
-#   Wed 30  "Løpe med Mona og Tuvis" 07:30–08:30 already on Trening — that IS the
-#           week's second easy run; deliberately not duplicated here.
-#   Thu 1   Forelesning 08:15–10:00 clashes with the Øya 08:45 yoga class again,
-#           so the easy run takes the 10:15 window and yoga moves to Sunday.
-#           "Møte Sopra" 16:45–22:45 is a long corporate evening → treated as a
-#           possible drinking night, so Friday is midday, never early.
-#   Fri 2   Golf 15:30–18:00 → glutes at 12:30.
-#   Sat 3   Completely free → long run, the one true open day of the week.
-#   Sun 4   Kongsgårdbanen 14:15 → yoga late morning, well clear of it.
-#
-# No hard quality this week by design: HRV ~45 ms (down from ~50) and sleep
-# averaging 7.1 h with a 5.8 h night on Sep 26. Strides only.
+#   Mon 19  Lesing 08–12 · Jobbsøking 13–15:30 · WAI møte 18–20 · call 20:45
+#           → easy run in the 15:45 gap, still daylight.
+#   Tue 20  Lesing 08–12 · TTT09 12:15–14 · tennis 13–14 · Ida Werkshop 14–16 ·
+#           Kongsgårdbanen 18:45 · Opprigg hackathon 20:00 → legs at 16:15.
+#   Wed 21  Hackathon 07:30–12:55 · Kimmo 13–14:15 → easy run + strides 14:45.
+#   Thu 22  Forelesning 08:15–10:00 clashes with the Øya 08:45 yoga class again,
+#           so mobility takes the 10:15 window; Medarbeidersamtale 16:00 after.
+#   Fri 23  Morning free · Golf 15:30–18:00 · Navier Stokes 18–23 → glutes 12:00.
+#   Sat 24  "Maia bdag" 16:00–00:00 → DRINKING DAY. Long run goes Saturday
+#           MORNING, before the party, not Sunday.
+#   Sun 25  Morning after Maia bdag → rest by design: no early session, no hard
+#           or long run. Also the DST switch (clocks back one hour).
 CALENDAR_WEEK: list[dict] = [
     {
-        "date": "2026-10-12",
+        "date": "2026-10-19",
         "title": "🏃 Easy run 5 km",
-        "start": "2026-10-12T16:00:00",
-        "end": "2026-10-12T17:00:00",
-        "notes": "Week 4 is a DELOAD, bestie — and deload is not a lost week, it's where weeks 1–3 actually turn into fitness. 🌱 6:30–6:50/km, HR under 155, full talk-test. If it feels too slow, it's correct. Jobbsøking ends 15:30 and WAI isn't till 18:00, so this hour is yours with the sun still up. ☀️ Soft week, same girl. — Eda 🫒",
+        "start": "2026-10-19T15:45:00",
+        "end": "2026-10-19T16:45:00",
+        "notes": "New week, clean slate, zero guilt about the quiet one behind us. 🌱 5 km at 6:30–6:50/km, HR under 155 — if it feels slow, it's correct. Jobbsøking ends 15:30 and WAI isn't till 18:00, so this hour is yours with the sun still up. ☀️ Three runs this week, and this is the one that makes the other two happen. — Eda 🫒",
     },
     {
-        "date": "2026-10-13",
+        "date": "2026-10-20",
         "title": "🦵 Legs + glutes (strength)",
-        "start": "2026-10-13T16:30:00",
-        "end": "2026-10-13T17:30:00",
-        "notes": "Lighter on purpose: RPE 6, three reps left in the tank, no grinding. 🍑 Hip thrust, RDL, split squat, glute bridge · log in Hevy on the watch. Golf wraps at 16:00 and Kongsgårdbanen isn't till 18:45 — we slot right in. Session one of two, and two is the whole Q4 headline. 💫 — Eda 🫒",
+        "start": "2026-10-20T16:15:00",
+        "end": "2026-10-20T17:15:00",
+        "notes": "It's been 20 days since the last lift, bestie — so today is reunion, not revenge. 🍑 RPE 6, three reps in reserve: hip thrust, RDL, split squat, glute bridge · log it in Hevy on the watch. Werkshop wraps at 16:00, Opprigg isn't till 20:00. Two legs days a week is the whole Q4 headline, and this is number one. 💫 — Eda 🫒",
     },
     {
-        "date": "2026-10-15",
+        "date": "2026-10-21",
+        "title": "🏃 Easy run 5 km + strides",
+        "start": "2026-10-21T14:45:00",
+        "end": "2026-10-21T15:45:00",
+        "notes": "Hackathon ends 12:55, Kimmo at 14:15 — then you get out while it's light. 🌷 5 km easy at 6:30–6:50/km, then 6×20 s strides, relaxed and fast-feeling, full walk back between. Strides are the only intensity this week on purpose: no readiness data on the watch, so we build, we don't gamble. 🩵 — Eda 🫒",
+    },
+    {
+        "date": "2026-10-22",
         "title": "🧘‍♀️ Yoga / mobility",
-        "start": "2026-10-15T12:00:00",
-        "end": "2026-10-15T13:00:00",
-        "notes": "Øya 08:45 collides with Moderne maskinlæring again, so mobility lives at midday now. 🩰 Hips, hamstrings, long spine, slow breathing — 20–40 min is plenty. Banked before Sony bedpress at 16:00, so you walk in loose and glowing instead of owing yourself something. 🌷 Mind and body on the same team. 🩵 — Eda 🫒",
+        "start": "2026-10-22T10:15:00",
+        "end": "2026-10-22T11:15:00",
+        "notes": "Forelesning ends 10:00 and Øya's 08:45 class clashes again, so mobility lives at midday. 🩰 Hips, hamstrings, long spine, slow breath — 20–40 min is plenty. Banked before Medarbeidersamtale at 16:00, so you walk into that one loose and glowing. 🌺 Mind and body on the same team. — Eda 🫒",
     },
     {
-        "date": "2026-10-16",
+        "date": "2026-10-23",
         "title": "🍑 Glute focus (strength)",
-        "start": "2026-10-16T18:30:00",
-        "end": "2026-10-16T19:30:00",
-        "notes": "Late start on purpose — bedpress was last night, so nothing early and nothing hard. 🌙 Abduction, kickbacks, bridges, walking lunges · RPE 6, leave it feeling worked not wrecked. Golf's done at 18:00, HAMMYYYY isn't till 22:00 — this hour fits perfectly, and then the night is yours with the week already won. ✨ Two legs days, done. 🍑 — Eda 🫒",
+        "start": "2026-10-23T12:00:00",
+        "end": "2026-10-23T13:00:00",
+        "notes": "Morning's wide open and golf isn't till 15:30 — perfect window. 🍉 Abduction, kickbacks, bridges, walking lunges · RPE 6, worked not wrecked, because tomorrow is the long run. Second legs day of the week: that's the promise kept, not the plan admired. 🍑✨ — Eda 🫒",
     },
     {
-        "date": "2026-10-18",
+        "date": "2026-10-24",
         "title": "🏃 Long run 7 km",
-        "start": "2026-10-18T11:00:00",
-        "end": "2026-10-18T12:15:00",
-        "notes": "Moved off Saturday on purpose — HAMMYYYY lands Friday 22:00 and Saturday morning belongs to recovery, not kilometres. 🌙 So the centrepiece sits here: slow start, 6:30–7:00/km, zero watch pressure. You ran 12.21 km on 23 September, so seven is well inside what your body already knows. 💫 Fuel first, sun's up, home long before Kongsgårdbanen at 14:15. Praha is 24 weeks out and this is the patient brick. 🌺 — Eda 🫒",
+        "start": "2026-10-24T10:30:00",
+        "end": "2026-10-24T11:45:00",
+        "notes": "Maia's bursdag kicks off 16:00 🎉 so the long run goes in the morning and the night stays yours, fully earned. 🌙 7 km at 6:30–7:00/km, slow start, no watch pressure — you ran 12.21 km on 23 September, so your body already knows this distance. Fuel first, sun's up, home with hours to spare before the party. Praha is 23 weeks out and this is the patient brick. 🌺 — Eda 🫒",
     },
 ]
