@@ -240,68 +240,82 @@ WEEKS: list[dict] = [
     },
 ]
 
-# Week 5 — Aerobic base (Mon 19 Oct – Sun 25 Oct) · plan says 21–23 km, we run
-# ~17 km. Garmin says the last 4 weeks held 5 runs / 27.4 km total and exactly
-# one run since 23 Sep (4.02 km on 12 Oct @ 6:00/km, HR 164), with no strength
-# session in 20 days and no readiness/HRV/sleep data recorded at all. Jumping
-# 4 km → 21 km would break the 10%/week spirit badly, so week 5 is re-entry:
-# 3 runs (5 + 5 + 7 km), 2 legs days, 1 mobility, strides as the only intensity.
-# No quality session — there is no readiness data to justify one.
+# Week 7 — Aerobic base (Mon 2 Nov – Sun 8 Nov) · Notion says 25–27 km, we run
+# ~16 km. Garmin reality check: the last three weeks landed 12.4 / 12.3 / 13.0 km,
+# so 25 km would be a ~95% jump — a flat breach of the 10%/week cap. We step
+# 13 → ~16 km instead and let the plan come back to the athlete. Strength is the
+# real gap: 3 sessions in 5 weeks against a target of 10, and 6 days since the
+# last one (26 Oct), so Tue + Fri legs are non-negotiable this week.
+#
+# Recovery read: the watch has not synced since 28 Oct — no readiness, HRV, sleep
+# or RHR for 29 Oct – 1 Nov. Last good data (27–28 Oct) was genuinely encouraging:
+# RHR 54–55 (down from 62 in September), HRV 52–57 BALANCED, sleep 7.6 h then
+# 6.0 h. With no current readiness we do not gamble on intensity: the only quality
+# is a 2 km steady finish on Monday, nothing more.
+#
+# Easy-pace problem persists: 28 Oct was 9.84 km @ 6:11/km at avg HR 175. That is
+# not easy, that is threshold in disguise. Easy is capped at 6:30–6:50/km this week.
 #
 # Calendar constraints read from iCloud for this week:
-#   Mon 19  Lesing 08–12 · Jobbsøking 13–15:30 · WAI møte 18–20 · call 20:45
-#           → easy run in the 15:45 gap, still daylight.
-#   Tue 20  Lesing 08–12 · TTT09 12:15–14 · tennis 13–14 · Ida Werkshop 14–16 ·
-#           Kongsgårdbanen 18:45 · Opprigg hackathon 20:00 → legs at 16:15.
-#   Wed 21  Hackathon 07:30–12:55 · Kimmo 13–14:15 → easy run + strides 14:45.
-#   Thu 22  Forelesning 08:15–10:00 clashes with the Øya 08:45 yoga class again,
-#           so mobility takes the 10:15 window; Medarbeidersamtale 16:00 after.
-#   Fri 23  Morning free · Golf 15:30–18:00 · Navier Stokes 18–23 → glutes 12:00.
-#   Sat 24  "Maia bdag" 16:00–00:00 → DRINKING DAY. Long run goes Saturday
-#           MORNING, before the party, not Sunday.
-#   Sun 25  Morning after Maia bdag → rest by design: no early session, no hard
-#           or long run. Also the DST switch (clocks back one hour).
+#   Mon 2   Lesing 08–12 · Jobbsøking 13–15:30 · WAI møte 18–20 → run at 15:45,
+#           the last daylight gap of the day.
+#   Tue 3   Lesing 08–12 · TTT09 møte 12:15–14:00 → legs at 15:00.
+#   Wed 4   "Løpe med Mona og Tuvis" ALREADY on Trening 07:30–08:30 — that is the
+#           Wednesday easy run, so the plan adds nothing and does not touch it.
+#           Skole 10–12 and 12:15–15:00 after.
+#   Thu 5   Forelesning 08:15–10:00 clashes with the Øya 08:45 yoga class again,
+#           and Founders HUB hackathon runs 13:00–23:00 → mobility at 10:30.
+#   Fri 6   Prez WAI (all-day marker) · Golf 15:30–18:00 · "Boost Henne paint and
+#           sip" 18:00–21:00 → DRINKING DAY (paint & sip = wine). Glutes at 10:00,
+#           well before any of it.
+#   Sat 7   Morning after paint & sip, plus Båtførerprøven → rest by design: no
+#           early session, no hard work, no long run. Gentle reset at 17:00 only.
+#           The long run moves to Sunday.
+#   Sun 8   "🎉Selma" all-day → long run goes at 11:00 in daylight, before the
+#           evening is hers. (That also makes Mon 9 a protected morning next week.)
+#
+# Family-calendar football sessions in Kristiansand are not hers — ignored.
 CALENDAR_WEEK: list[dict] = [
     {
-        "date": "2026-10-19",
-        "title": "🏃 Easy run 5 km",
-        "start": "2026-10-19T15:45:00",
-        "end": "2026-10-19T16:45:00",
-        "notes": "New week, clean slate, zero guilt about the quiet one behind us. 🌱 5 km at 6:30–6:50/km, HR under 155 — if it feels slow, it's correct. Jobbsøking ends 15:30 and WAI isn't till 18:00, so this hour is yours with the sun still up. ☀️ Three runs this week, and this is the one that makes the other two happen. — Eda 🫒",
+        "date": "2026-11-02",
+        "title": "\U0001f3c3 Easy run 4 km + steady finish",
+        "start": "2026-11-02T15:45:00",
+        "end": "2026-11-02T16:30:00",
+        "notes": "Monday, and we open the biggest week since September. \U0001f331 4 km: first 2 km properly easy at 6:30\u20136:50/km, last 2 km steady at 6:05\u20136:15/km \u2014 that is the whole quality dose for the week and it is deliberate. Real talk with love: 28 Oct was 6:11/km at HR 175, babe, that is not easy, that is threshold wearing an easy-run costume. Slow now = fast in Praha. Jobbs\u00f8king ends 15:30 and WAI is not till 18:00, so this is your daylight. \u2600\ufe0f \u2014 Eda \U0001f952",
     },
     {
-        "date": "2026-10-20",
-        "title": "🦵 Legs + glutes (strength)",
-        "start": "2026-10-20T16:15:00",
-        "end": "2026-10-20T17:15:00",
-        "notes": "It's been 20 days since the last lift, bestie — so today is reunion, not revenge. 🍑 RPE 6, three reps in reserve: hip thrust, RDL, split squat, glute bridge · log it in Hevy on the watch. Werkshop wraps at 16:00, Opprigg isn't till 20:00. Two legs days a week is the whole Q4 headline, and this is number one. 💫 — Eda 🫒",
+        "date": "2026-11-03",
+        "title": "\U0001f9b5 Legs + glutes (strength)",
+        "start": "2026-11-03T15:00:00",
+        "end": "2026-11-03T16:15:00",
+        "notes": "Six days since the last lift and three sessions in five weeks against a target of ten \u2014 so this is the session the whole quarter is actually about. \U0001f351 Hip thrust, RDL, split squat, glute bridge, abduction finisher \u00b7 RPE 7, two reps in reserve \u00b7 log it in Hevy on the watch. TTT09 m\u00f8te wraps at 14:00 and the evening is yours. Legs twice a week is the headline, not the side quest. \U0001f4ab \u2014 Eda \U0001f952",
     },
     {
-        "date": "2026-10-21",
-        "title": "🏃 Easy run 5 km + strides",
-        "start": "2026-10-21T14:45:00",
-        "end": "2026-10-21T15:45:00",
-        "notes": "Hackathon ends 12:55, Kimmo at 14:15 — then you get out while it's light. 🌷 5 km easy at 6:30–6:50/km, then 6×20 s strides, relaxed and fast-feeling, full walk back between. Strides are the only intensity this week on purpose: no readiness data on the watch, so we build, we don't gamble. 🩵 — Eda 🫒",
+        "date": "2026-11-05",
+        "title": "\U0001f9d8\u200d\u2640\ufe0f Yoga / mobility",
+        "start": "2026-11-05T10:30:00",
+        "end": "2026-11-05T11:30:00",
+        "notes": "\u00d8ya's 08:45 class clashes with Forelesning again, so mobility takes the 10:30 window \u2014 and it has to be today, because the Founders HUB hackathon owns 13:00\u201323:00. \U0001f3b0 Hips, hamstrings, long spine, slow breath; 30\u201340 min is plenty. Ten hours of hackathon posture is coming for your hip flexors, so get ahead of it. Mind and body on the same team. \U0001f33a \u2014 Eda \U0001f952",
     },
     {
-        "date": "2026-10-22",
-        "title": "🧘‍♀️ Yoga / mobility",
-        "start": "2026-10-22T10:15:00",
-        "end": "2026-10-22T11:15:00",
-        "notes": "Forelesning ends 10:00 and Øya's 08:45 class clashes again, so mobility lives at midday. 🩰 Hips, hamstrings, long spine, slow breath — 20–40 min is plenty. Banked before Medarbeidersamtale at 16:00, so you walk into that one loose and glowing. 🌺 Mind and body on the same team. — Eda 🫒",
+        "date": "2026-11-06",
+        "title": "\U0001f351 Glute focus (strength)",
+        "start": "2026-11-06T10:00:00",
+        "end": "2026-11-06T11:15:00",
+        "notes": "Legs day two \u2014 the promise kept, not the plan admired. \U0001f349 Abduction, kickbacks, bridges, walking lunges, calf raises \u00b7 RPE 6, worked not wrecked. Morning on purpose: golf is 15:30 and paint & sip is 18:00, so we bank it early and the night stays yours, fully earned. \U0001f377 If the WAI prez eats this morning, move it to Thursday 10:30 and let yoga slide to Saturday \u2014 the week is what matters, never one day. \U0001f351\u2728 \u2014 Eda \U0001f952",
     },
     {
-        "date": "2026-10-23",
-        "title": "🍑 Glute focus (strength)",
-        "start": "2026-10-23T12:00:00",
-        "end": "2026-10-23T13:00:00",
-        "notes": "Morning's wide open and golf isn't till 15:30 — perfect window. 🍉 Abduction, kickbacks, bridges, walking lunges · RPE 6, worked not wrecked, because tomorrow is the long run. Second legs day of the week: that's the promise kept, not the plan admired. 🍑✨ — Eda 🫒",
+        "date": "2026-11-07",
+        "title": "\U0001f319 Rest + gentle reset",
+        "start": "2026-11-07T17:00:00",
+        "end": "2026-11-07T17:30:00",
+        "notes": "Paint & sip last night and B\u00e5tf\u00f8rerpr\u00f8ven today \u2014 so this is a rest day by design, not by accident. \U0001fab5 No alarm, nothing early, nothing hard, and the long run has already been moved to Sunday for exactly this reason. If you want anything at all: 20 min of easy stretching or a walk by the river, late afternoon, that is it. Water, food, 8 hours tonight. Recovery is not the pause in the plan, it IS the plan. \U0001f319 \u2014 Eda \U0001f952",
     },
     {
-        "date": "2026-10-24",
-        "title": "🏃 Long run 7 km",
-        "start": "2026-10-24T10:30:00",
-        "end": "2026-10-24T11:45:00",
-        "notes": "Maia's bursdag kicks off 16:00 🎉 so the long run goes in the morning and the night stays yours, fully earned. 🌙 7 km at 6:30–7:00/km, slow start, no watch pressure — you ran 12.21 km on 23 September, so your body already knows this distance. Fuel first, sun's up, home with hours to spare before the party. Praha is 23 weeks out and this is the patient brick. 🌺 — Eda 🫒",
+        "date": "2026-11-08",
+        "title": "\U0001f3c3 Long run 7 km",
+        "start": "2026-11-08T11:00:00",
+        "end": "2026-11-08T12:00:00",
+        "notes": "The one that builds the engine. \U0001f33a 7 km at 6:30\u20137:00/km \u2014 slow start, no watch pressure, conversational the whole way. You ran 9.84 km on 28 Oct, so your body already knows this distance; today we just do it at the right effort. 11:00 means full daylight and home long before Selma's evening \U0001f389. Reflective layer, headlamp if the light turns. Praha is 22 weeks out and this is the patient brick that gets you there. \U0001f49a \u2014 Eda \U0001f952",
     },
 ]
